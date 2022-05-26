@@ -31,7 +31,7 @@ a:active {
 <body>
 <!--StartFragment-->
 
-Selector | Example | Example description
+選擇器| 範例| 範例描述
 -- | -- | --
 :active | a:active | Selects the active link
 :checked | input:checked | Selects every checked element
@@ -75,7 +75,7 @@ Selector | Example | Example description
 <body>
 <!--StartFragment-->
 
-Selector | Example | Example description
+選擇器| 範例| 範例描述
 -- | -- | --
 ::after | p::after | Insert content after every ``<p>`` element
 ::before | p::before | Insert content before every ``<p>`` element
@@ -124,7 +124,7 @@ For backward compatibility, the single-colon syntax is acceptable for CSS2 and C
 <body>
 <!--StartFragment-->
 
-Selector | Example | Example description
+選擇器| 範例| 範例描述
 -- | -- | --
 ::after | p::after | Insert something after the content of each ``<p>`` element
 ::before | p::before | Insert something before the content of each ``<p>`` element
@@ -143,7 +143,7 @@ Selector | Example | Example description
 <body>
 <!--StartFragment-->
 
-Selector | Example | Example description
+選擇器| 範例| 範例描述
 -- | -- | --
 :active | a:active | Selects the active link
 :checked | input:checked | Selects every checked element
