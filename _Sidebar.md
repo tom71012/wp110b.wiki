@@ -1,6 +1,5 @@
-# 1.[Markdown](markdown)
-# 2.[HTML](HTML)
-# 3.[CSS](css)
+# 1.[HTML](HTML)
+# 2.[CSS](css)
 # 3.[Week1](Week1)
 * [MARKDOWN語法](https://github.com/tom71012/wp110b/wiki/Week1#markdown%E8%AA%9E%E6%B3%95)
 * [由Markdown處理器產生的HTML](https://github.com/tom71012/wp110b/wiki/Week1#%E7%94%B1markdown%E8%99%95%E7%90%86%E5%99%A8%E7%94%A2%E7%94%9F%E7%9A%84html)
