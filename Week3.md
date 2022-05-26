@@ -12,14 +12,14 @@ p {
 <body>
 <!--StartFragment-->
 
-Selector | Example | Example description
+選擇器| 範例| 範例描述
 -- | -- | --
 #id | #firstname | Selects the element with id="firstname"
 .class | .intro | Selects all elements with class="intro"
-element.class | p.intro | Selects only < p > elements with class="intro"
+element.class | p.intro | Selects only ``<p>`` elements with class="intro"
 |* | * | Selects all elements
-element | p | Selects all < p > elements
-element,element,.. | div, p | Selects all < div > elements and all < p > elements
+element | p | Selects all ``<p>`` elements
+element,element,.. | div, p | Selects all ``<div>`` elements and all ``<p>`` elements
 
 <!--EndFragment-->
 </body>
@@ -31,12 +31,12 @@ element,element,.. | div, p | Selects all < div > elements and all < p > element
 <body>
 <!--StartFragment-->
 
-Selector | Example | Example description
+選擇器| 範例| 範例描述
 -- | -- | --
-element element | div p | Selects all < p > elements inside < div > elements
-element>element | div > p | Selects all < p > elements where the parent is a < div > element
-element+element | div + p | Selects the first < p > element that are placed immediately after < div > elements
-element1~element2 | p ~ ul | Selects every < ul > element that are preceded by a < p > element
+element element | div p | Selects all ``<p>`` elements inside ``<div>`` elements
+element>element | div > p | Selects all ``<p>`` elements where the parent is a ``<div>`` element
+element+element | div + p | Selects the first ``<p>`` element that are placed immediately after ``<div>`` elements
+element1~element2 | p ~ ul | Selects every ``<ul>`` element that are preceded by a ``<p>`` element
 
 <!--EndFragment-->
 </body>
