@@ -26,4 +26,7 @@
 * [安裝Deno](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#%E5%AE%89%E8%A3%9Ddeno)
 * [Output(輸出)](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#output%E8%BC%B8%E5%87%BA)
 * [Statement](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#statement)
+# 8. [Week8](Week8)
+* [JavaScript Objects](https://www.w3schools.com/js/js_object_definition.asp)
+* [JavaScript Primitives(基元)](https://github.com/tom71012/wp110b/wiki/Week8#javascript-primitives%E5%9F%BA%E5%85%83)
 
