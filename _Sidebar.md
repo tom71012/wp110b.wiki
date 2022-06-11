@@ -19,3 +19,9 @@
 * [The ::first-line Pseudo-element:](https://github.com/tom71012/wp110b/wiki/Week4#the-first-line-pseudo-element)
 * [All CSS Pseudo Elements](https://github.com/tom71012/wp110b/wiki/Week4#all-css-pseudo-elements-1)
 * [All CSS Pseudo Classes](https://github.com/tom71012/wp110b/wiki/Week4#all-css-pseudo-classes-1)
+# 7. [Week5(JavaScript)](Week5(JavaScript))
+* [JavaScript](https://www.w3schools.com/js/js_intro.asp)
+* [介紹](https://www.w3schools.com/js/js_intro.asp)
+* []
+* []
+* []
