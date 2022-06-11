@@ -48,7 +48,7 @@ i= 4 s= 10
 i= 5 s= 15
 sum(5)=15
 ````
-# modify-function()
+# modify-function
 ````
 function modify(num, array) {
   num = num + 1;
