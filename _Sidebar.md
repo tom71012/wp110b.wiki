@@ -40,6 +40,9 @@
 * [物件範例](https://github.com/tom71012/wp110b/wiki/Week9#%E7%89%A9%E4%BB%B6%E7%AF%84%E4%BE%8B)
 * [c2e(json)](https://github.com/tom71012/wp110b/wiki/Week9#c2ejson)
 * [e2c(json)](https://github.com/tom71012/wp110b/wiki/Week9#e2cjson)
+# 8.[Week11](Week11)
+* [Hash](https://github.com/tom71012/wp110b/wiki/Week11#hash)
+* [Include Modules](https://github.com/tom71012/wp110b/wiki/Week11#include-modules)
 
 
 
