@@ -27,4 +27,21 @@
 # 6. [Week8](Week8)
 * [JavaScript Objects](https://www.w3schools.com/js/js_object_definition.asp)
 * [JavaScript Primitives(基元)](https://github.com/tom71012/wp110b/wiki/Week8#javascript-primitives%E5%9F%BA%E5%85%83)
+# 7.[Week9](Week9)
+* [function(函數)](https://github.com/tom71012/wp110b/wiki/Week9#function%E5%87%BD%E6%95%B8)
+* [max-function(最大值函數)](https://github.com/tom71012/wp110b/wiki/Week9#max-function%E6%9C%80%E5%A4%A7%E5%80%BC%E5%87%BD%E6%95%B8)
+* [sum-function](https://github.com/tom71012/wp110b/wiki/Week9#sum-function)
+* [modify-function](https://github.com/tom71012/wp110b/wiki/Week9#modify-function)
+* [fptr](https://github.com/tom71012/wp110b/wiki/Week9#fptr)
+* [微分](https://github.com/tom71012/wp110b/wiki/Week9#%E5%BE%AE%E5%88%86)
+* [積分](https://github.com/tom71012/wp110b/wiki/Week9#%E7%A9%8D%E5%88%86)
+* [map](https://github.com/tom71012/wp110b/wiki/Week9#map)
+* [run](https://github.com/tom71012/wp110b/wiki/Week9#run)
+* [物件範例](https://github.com/tom71012/wp110b/wiki/Week9#%E7%89%A9%E4%BB%B6%E7%AF%84%E4%BE%8B)
+* [c2e(json)](https://github.com/tom71012/wp110b/wiki/Week9#c2ejson)
+* [e2c(json)](https://github.com/tom71012/wp110b/wiki/Week9#e2cjson)
+
+
+
+
 
