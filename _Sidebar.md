@@ -22,6 +22,8 @@
 # 7. [Week5(JavaScript)](Week5(JavaScript))
 * [JavaScript](https://www.w3schools.com/js/js_intro.asp)
 * [介紹](https://www.w3schools.com/js/js_intro.asp)
-* []
-* []
-* []
+* [First JavaScript](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#first-javascript)
+* [安裝Deno](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#%E5%AE%89%E8%A3%9Ddeno)
+* [Output(輸出)](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#output%E8%BC%B8%E5%87%BA)
+* [Statement](https://github.com/tom71012/wp110b/wiki/Week5(JavaScript)#statement)
+
