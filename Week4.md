@@ -1,5 +1,5 @@
-# Anchor Pseudo-classes
-Links can be displayed in different ways:
+# Anchor Pseudo-classes(Anchor 虛擬類別/僞類)
+鏈結可以用不同的方式顯示。
 
 ````
 /* unvisited link */
@@ -23,9 +23,9 @@ a:active {
 }
 ````
 
-<b>Note</b>: ``a:hover`` MUST come after a:link and ``a:visited`` in the CSS definition in order to be effective! ``a:active`` MUST come after ``a:hover`` in the CSS definition in order to be effective! Pseudo-class names are not case-sensitive.
+<b>Note</b>: ``a:hover``**必须**在CSS定義中的``a:link``和``a:visited``之後，才能生效！``a:active`` **必须**在CSS定義中的``a:hover``之後，才能生效。僞類名稱是**不區分大小寫的**。
 
-# [All CSS Pseudo Classes](https://www.w3schools.com/css/css_pseudo_classes.asp)
+# [All CSS Pseudo Classes(僞類)](https://www.w3schools.com/css/css_pseudo_classes.asp)
 
 <html>
 <body>
@@ -33,43 +33,43 @@ a:active {
 
 選擇器| 範例| 範例描述
 -- | -- | --
-:active | a:active | Selects the active link
-:checked | input:checked | Selects every checked element
-:disabled | input:disabled | Selects every disabled element
-:empty | p:empty | Selects every ``<p>`` element that has no children
-:enabled | input:enabled | Selects every enabled < input > element
-:first-child | p:first-child | Selects every ``<p>`` elements that is the first child of its parent
-:first-of-type | p:first-of-type | Selects every ``<p>`` element that is the first ``<p>`` element of its parent
-:focus | input:focus | Selects the ``<input> ``element that has focus
-:hover | a:hover | Selects links on mouse over
-:in-range | input:in-range | Selects ``<input>`` elements with a value within a specified range
-:invalid | input:invalid | Selects all ``<input>`` elements with an invalid value
-:lang(language) | p:lang(it) | Selects every ``<p>`` element with a lang attribute value starting with "it"
-:last-child | p:last-child | Selects every ``<p>`` elements that is the last child of its parent
-:last-of-type | p:last-of-type | Selects every ``<p>`` element that is the last ``<p>`` element of its parent
-:link | a:link | Selects all unvisited links
-:not(selector) | :not(p) | Selects every element that is not a ``<p>`` element
-:nth-child(n) | p:nth-child(2) | Selects every ``<p>`` element that is the second child of its parent
-:nth-last-child(n) | p:nth-last-child(2) | Selects every ``<p>`` element that is the second child of its parent, counting from the last child
-:nth-last-of-type(n) | p:nth-last-of-type(2) | Selects every ``<p>`` element that is the second ``<p>`` element of its parent, counting from the last child
-:nth-of-type(n) | p:nth-of-type(2) | Selects every ``<p>`` element that is the second ``<p>`` element of its parent
-:only-of-type | p:only-of-type | Selects every ``<p>`` element that is the only ``<p>`` element of its parent
-:only-child | p:only-child | Selects every ``<p>`` element that is the only child of its parent
-:optional | input:optional | Selects <input> elements with no "required" attribute
-:out-of-range | input:out-of-range | Selects <input> elements with a value outside a specified range
-:read-only | input:read-only | Selects <input> elements with a "readonly" attribute specified
-:read-write | input:read-write | Selects <input> elements with no "readonly" attribute
-:required | input:required | Selects ``<input>`` elements with a "required" attribute specified
-:root | root | Selects the document's root element
-:target | #news:target | Selects the current active #news element (clicked on a URL containing that anchor name)
-:valid | input:valid | Selects all <input> elements with a valid value
-:visited | a:visited | Selects all visited links
+:active | a:active | 選擇有效的鏈結
+:checked | input:checked | 選擇每個被選中的元素
+:disabled | input:disabled | 選擇所有被禁用的元素
+:empty | p:empty | 選擇所有沒有子元素的``<p>``元素
+:enabled | input:enabled | 選擇所有被啟用的 ``<input>``元素
+:first-child | p:first-child |選擇器匹配屬於任意元素的第一個子元素的``<p>``元素
+:first-of-type | p:first-of-type |選擇每個``<p>``元素是其父元素的第一個``<p>``元素
+:focus | input:focus | 選擇有焦點的``<input>``元素
+:hover | a:hover | 把鼠標放在鏈結上的狀態
+:in-range | input:in-range | 選擇值在指定範圍內的``<input>``元素
+:invalid | input:invalid | 選擇所有具無效值的``<input>``元素
+:lang(language) | p:lang(it) | 選擇每一個lang屬性值以 "it "開頭的``<p>``元素
+:last-child | p:last-child | 選擇所有``<p>`` 元素的最後一個子元素
+:last-of-type | p:last-of-type | 選擇每個``<p>``元素是其母元素的最後一個``<p>``元素
+:link | a:link | 選擇所有未被訪問的鏈結
+:not(selector) | :not(p) | 選擇每個不是``<p>``的元素
+:nth-child(n) | p:nth-child(2) | 選擇所有``<p>``元素的父元素的第二個子元素
+:nth-last-child(n) | p:nth-last-child(2) | 選擇所有``<p>``元素倒數的第二個子元素
+:nth-last-of-type(n) | p:nth-last-of-type(2) | 選擇所有``<p>``元素倒數的第二個為``<p>``的子元素
+:nth-of-type(n) | p:nth-of-type(2) | 選擇所有``<p>``元素第二個為``<p>``的子元素
+:only-of-type | p:only-of-type | 選擇所有僅有一個子元素為``<p>``的元素
+:only-child | p:only-child | 選擇所有僅有一個子元素的``<p>``元素
+:optional | input:optional | 選擇沒有 "required "屬性的``<input>``元素
+:out-of-range | input:out-of-range | 選擇值超出指定範圍的``<input>``元素
+:read-only | input:read-only | 選擇指定有"readonly"屬性的``<input>``元素
+:read-write | input:read-write | 選擇沒有"readonly"屬性的``<input>``元素
+:required | input:required | 選擇指定有"required"屬性的``<input>``元素
+:root | root | 選擇文檔的根元素
+:target | #news:target | 選擇當前活動#news元素(點擊URL包含錨的名字)
+:valid | input:valid |選擇所有具有有效值的``<input>``元素
+:visited | a:visited | 選擇所有訪問過的鏈結
 
 <!--EndFragment-->
 </body>
 </html>
 
-# [All CSS Pseudo Elements](https://www.w3schools.com/css/css_pseudo_classes.asp)
+# [All CSS Pseudo Elements(僞元素)](https://www.w3schools.com/css/css_pseudo_classes.asp)
 
 <html>
 <body>
@@ -77,27 +77,24 @@ a:active {
 
 選擇器| 範例| 範例描述
 -- | -- | --
-::after | p::after | Insert content after every ``<p>`` element
-::before | p::before | Insert content before every ``<p>`` element
-::first-letter | p::first-letter | Selects the first letter of every ``<p>`` element
-::first-line | p::first-line | Selects the first line of every ``<p>`` element
-::selection | p::selection | Selects the portion of an element that is selected by a user
-
+::after | p::after | 在每個``<p>``元素後插入内容
+::before | p::before | 在每個``<p>``元素前插入内容
+::first-letter | p::first-letter | 選擇每個``<p>``元素的第一個字母
+::first-line | p::first-line | 選擇每一個``<p>``元素的第一行
+::selection | p::selection | 選擇每一個元素中被user選中的部分
 <!--EndFragment-->
 </body>
 </html>
 
 # The ::first-line Pseudo-element:
-
-The ``::first-line`` pseudo-element is used to add a special style to the first line of a text. The following example formats the first line of the text in all <p> elements
-
+``::first-line``僞元素用於為文本的第一行添加特殊樣式。下面的例子是對所有``<p>``元素中的第一行文字進行格式化。
 ````
 p::first-line {
   color: #ff0000;
   font-variant: small-caps;
 }
 ````
-<b>Note</b>: The ``::first-line`` pseudo-element can only be applied to block-level elements. The following properties apply to the ``::first-line`` pseudo-element:
+<b>Note</b>: ``::first-line``偽元素只能應用於塊級元素。以下屬性適用於``::first-line``偽元素:
 
 * font properties
 * color properties
@@ -110,13 +107,13 @@ p::first-line {
 * line-height
 * clear
 
-<b>Notice the double colon notation</b> - ``::first-line versus``  ``:first-line``
+<b>注意雙冒號的記號</b> - ``::first-line`` versus ``:first-line``
 
-The double colon replaced the single-colon notation for pseudo-elements in CSS3. This was an attempt from W3C to distinguish between <b>pseudo-classes and pseudo-elements</b>.
+雙冒號取代了CSS3中偽元素的單冒號符號。 这是W3C為區分<b>僞類</b>和<b>偽元素</b>而做出的嘗試。
 
-The single-colon syntax was used for both pseudo-classes and pseudo-elements in CSS2 and CSS1.
+在CSS2和CSS1中，僞類和偽元素都使用了單冒號的語法。
 
-For backward compatibility, the single-colon syntax is acceptable for CSS2 and CSS1 pseudo-elements.
+為了向後兼容，單冒號的語法對於CSS2和CSS1的偽元素是可以接受的。
 
 # [All CSS Pseudo Elements](https://www.w3schools.com/CSS/css_pseudo_elements.asp)
 
@@ -126,57 +123,14 @@ For backward compatibility, the single-colon syntax is acceptable for CSS2 and C
 
 選擇器| 範例| 範例描述
 -- | -- | --
-::after | p::after | Insert something after the content of each ``<p>`` element
-::before | p::before | Insert something before the content of each ``<p>`` element
-::first-letter | p::first-letter | Selects the first letter of each ``<p>`` element
-::first-line | p::first-line | Selects the first line of each ``<p>`` element
-::marker | ::marker | Selects the markers of list items
-::selection | p::selection | Selects the portion of an element that is selected by a use
+::after | p::after | 在每個``<p>``元素的内容後插入一些東西
+::before | p::before | 在每個``<p>``元素的内容之前插入一些東西
+::first-letter | p::first-letter | 選擇個``<p>``元素的第一個字母
+::first-line | p::first-line | 選擇每個``<p>``元素的第一行
+::marker | ::marker | 選擇列表項目的標記
+::selection | p::selection | 選擇一個元素的部分，通過使用
 
 <!--EndFragment-->
 </body>
 </html>
 
-# [All CSS Pseudo Classes](https://www.w3schools.com/CSS/css_pseudo_elements.asp)
-
-<html>
-<body>
-<!--StartFragment-->
-
-選擇器| 範例| 範例描述
--- | -- | --
-:active | a:active | Selects the active link
-:checked | input:checked | Selects every checked element
-:disabled | input:disabled | Selects every disabled ``<input>`` element
-:empty | p:empty | Selects every ``<p``> element that has no children
-:enabled | input:enabled | Selects every enabled <input> element
-:first-child | p:first-child | Selects every ``<p>`` elements that is the first child of its parent
-:first-of-type | p:first-of-type | Selects every ``<p>`` element that is the first ``<p>`` element of its parent
-:focus | input:focus | Selects the ``<input>`` element that has focus
-:hover | a:hover | Selects links on mouse over
-:in-range | input:in-range | Selects ``<input>`` elements with a value within a specified range
-:invalid | input:invalid | Selects all ``<input>`` elements with an invalid value
-:lang(language) | p:lang(it) | Selects every ``<p>`` element with a lang attribute value starting with "it"
-:last-child | p:last-child | Selects every ``<p>`` elements that is the last child of its parent
-:last-of-type | p:last-of-type | Selects every ``<p>`` element that is the last ``<p>`` element of its parent
-:link | a:link | Selects all unvisited links
-:not(selector) | :not(p) | Selects every element that is not a ``<p>`` element
-:nth-child(n) | p:nth-child(2) | Selects every ``<p>`` element that is the second child of its parent
-:nth-last-child(n) | p:nth-last-child(2) | Selects every ``<p>`` element that is the second child of its parent, counting from the last child
-:nth-last-of-type(n) | p:nth-last-of-type(2) | Selects every ``<p>`` element that is the second ``<p>`` element of its parent, counting from the last child
-:nth-of-type(n) | p:nth-of-type(2) | Selects every ``<p>`` element that is the second ``<p>`` element of its parent
-:only-of-type | p:only-of-type | Selects every ``<p>`` element that is the only ``<p>`` element of its parent
-:only-child | p:only-child | Selects every ``<p>`` element that is the only child of its parent
-:optional | input:optional | Selects <input> elements with no "required" attribute
-:out-of-range | input:out-of-range | Selects <input> elements with a value outside a specified range
-:read-only | input:read-only | Selects <input> elements with a "readonly" attribute specified
-:read-write | input:read-write | Selects <input> elements with no "readonly" attribute
-:required | input:required | Selects <input> elements with a "required" attribute specified
-:root | root | Selects the document's root element
-:target | #news:target | Selects the current active #news element (clicked on a URL containing that anchor name)
-:valid | input:valid | Selects all <input> elements with a valid value
-:visited | a:visited | Selects all visited links
-
-<!--EndFragment-->
-</body>
-</html>
