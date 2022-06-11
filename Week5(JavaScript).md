@@ -26,11 +26,11 @@ Click me to display Date and Time.</button>
 </body>
 </html> 
 ````
-### 安裝Deno
+## 安裝Deno
 ````
 https://deno.land/manual/getting_started/installation?fbclid=IwAR0pzD5hFOP1Znday_-W5zauqSoZuPqafqVGydbooBRvkCy726kfU6udnNY
 ````
-### Output(輸出)
+## Output(輸出)
 
 <p>JavaScript可以用不同的方式 "顯示 "數據:</p>
 
@@ -39,7 +39,7 @@ https://deno.land/manual/getting_started/installation?fbclid=IwAR0pzD5hFOP1Znday
 * 使用``window.alert()``，寫進一個警報框。
 * 使用``console.log()``，寫入瀏覽器控制台。
 
-### Statement
+## Statement
 
 <html>
 <body>
