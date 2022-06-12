@@ -1,1 +1,1 @@
-本網誌修改自維基百科，採用[CC-BY-SA](https://zh.wikipedia.org/zh-tw/Wikipedia%3ACC_BY-SA_3.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC)授權
+本網誌修改自[w3School](https://www.w3schools.com/)由w3School的[Terms of Service](https://web.archive.org/web/20220511201817/https://www.w3schools.com/about/about_copyright.asp)授權
